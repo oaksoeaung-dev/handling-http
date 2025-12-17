@@ -1,0 +1,15 @@
+<ul>
+  @for (place of places(); track place.id) {
+    <li class="place-item">
+      <button (click)="onSelectPlace(place)">
+        <img
+          [ngSrc]="'http://localhost:3000/' + place.image.src"
+          [alt]="place.image.alt"
+          width="1376"
+          height="864"
+        />
+        <h3>{{ place.title }}</h3>
+      </button>
+    </li>
+  }
+</ul>
